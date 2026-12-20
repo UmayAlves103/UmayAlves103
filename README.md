@@ -1,16 +1,19 @@
-## Hi there 👋
+# Howdy, I'm UmayAlves103
 
-<!--
-**UmayAlves103/UmayAlves103** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Learning, building, repeating. Database engineer.
 
-Here are some ideas to get you started:
+> Hi there — Security researcher | R | native Greek, learning Catalan | hiking
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Learning Malay and Japanese
+- 📍 Based in Seattle United States
+- ⚡ I still keep a TODO.txt.
+- Speaks Mandarin, Vietnamese & a bit of Indonesian
+- Python, Go & Rust
+- Zig
+- JavaScript
+- C++ & Python
+- Elixir
+- SQL & PostgreSQL
+- Python & pandas
+
+_Always happy to talk shop._
